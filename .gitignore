@@ -1,0 +1,10 @@
+# Ignore everything in the root
+/*
+
+# Whitelist the .gitignore file itself
+!.gitignore
+
+# Whitelist your specific top-level directories
+!/config/
+!/groovy/
+!/mods/
